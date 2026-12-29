@@ -1,0 +1,6 @@
+package topsinoty:journal;
+
+world journal {
+    import os:process/process@0.5.0;
+    export os:journal/journal@0.5.0;
+}

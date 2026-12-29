@@ -1,9 +1,9 @@
 package main
 
 import (
-	"topsinoty.com/lib/go/wire"
-	"topsinoty.com/os/share/contracts/call/process"
-	service "topsinoty.com/os/share/contracts/provide/journal"
+	service "github.com/topsinoty/topsi-journal/bindings/journal"
+	"github.com/topsinoty/topsi-journal/bindings/process"
+	"github.com/topsinoty/topsi-lib/go/wire"
 )
 
 const retention = 1024
