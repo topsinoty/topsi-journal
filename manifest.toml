@@ -3,10 +3,11 @@ version = "0.3.0"
 dependencies = ["kernel/process"]
 exports = []
 
-[[needs]]
-target = "os.process#Process"
-action = "Origin"
 [limits]
 memory-bytes = 16777216
 threads = 4
 outstanding-calls = 4
+
+[[needs]]
+target = "os.process#Process"
+action = "Origin"
