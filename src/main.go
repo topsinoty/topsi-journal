@@ -2,8 +2,8 @@
 package main
 
 import (
-	service "github.com/topsinoty/topsi-journal/src/bindings/journal"
-	"github.com/topsinoty/topsi-journal/src/bindings/process"
+	service "github.com/topsinoty/topsi-journal/modules/bindings/journal"
+	"github.com/topsinoty/topsi-journal/modules/bindings/process"
 	"github.com/topsinoty/topsi-lib/go/wire"
 )
 
